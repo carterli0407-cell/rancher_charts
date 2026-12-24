@@ -18676,9 +18676,9 @@ entries:
       catalog.cattle.io/release-name: longhorn-crd
     apiVersion: v1
     appVersion: v1.13.1
-    created: "2026-12-23T17:16:07.959649034-07:00"
+    created: "2026-12-30T09:44:23.676062854-07:00"
     description: Installs the CRDs for longhorn.
-    digest: f7fd5c6eb660dd69b67cfb6e67b112cac405126436df67a56c74124178168102
+    digest: 9a031c825dc939a9885a1f6291a5dbea4b29881840ccf8c5b9306c1c04c37d91
     name: longhorn-crd
     urls:
     - assets/longhorn-crd/longhorn-crd-109.5.0+up1.13.1.tgz
